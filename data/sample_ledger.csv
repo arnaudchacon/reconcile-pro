@@ -1,0 +1,63 @@
+date,description,reference,currency,amount,gl_account,entity
+2026-01-02,AWS Hong Kong Ltd - Cloud Infrastructure Q1,PO-HK-0087,HKD,-45620.0,2100 - Accounts Payable,Payoneer HK
+2026-01-02,Stripe Inc (US) - Payment Processing Fee,WIR-2026-01-02,USD,-25000.0,2100 - Accounts Payable,Payoneer HK
+2026-01-02,AWS Hong Kong Ltd - Cloud Infrastructure Q1 (DUP),PO-HK-0087-D,HKD,-45620.0,2100 - Accounts Payable,Payoneer HK
+2026-01-03,Alibaba Cloud HK - Revenue Settlement,INV-2026-0101,HKD,125000.0,1200 - Accounts Receivable,Payoneer HK
+2026-01-05,Payoneer Global - USD Funding Transfer,WIR-2026-01-05,USD,500000.0,4500 - Intercompany,Payoneer HK
+2026-01-05,Alipay (HK) - RMB Settlement Transfer,WIR-2026-01-05,CNY,1250000.0,4500 - Intercompany,Payoneer HK
+2026-01-06,Payoneer SG Intragroup Settlement,WIR-2026-01-06,HKD,250000.0,4500 - Intercompany,Payoneer HK
+2026-01-06,Payoneer EU - Cross-Border Settlement,WIR-2026-01-06,EUR,320000.0,4500 - Intercompany,Payoneer HK
+2026-01-07,Salesforce Singapore - CRM Annual License,PO-SG-0201,USD,-8400.0,2100 - Accounts Payable,Payoneer SG
+2026-01-08,Shenzhen Nanshan Office - Jan Rent,PO-CN-0401,CNY,-145000.0,2100 - Accounts Payable,Payoneer HK
+2026-01-08,Outbound Wire Transfer HKD Pool 004421,WIR-HK-004421,HKD,-44200.0,1000 - Cash & Equivalents,Payoneer HK
+2026-01-08,DHL Express (HK) - Courier Services Jan,PO-HK-0089,HKD,-12450.0,2100 - Accounts Payable,Payoneer HK
+2026-01-09,SAP SE - Enterprise License Q1 2026,PO-EU-0301,EUR,-34800.0,2100 - Accounts Payable,Payoneer HK
+2026-01-09,Intercompany Transfer to Payoneer SG,IC-HK-SG-0109,HKD,-350000.0,4500 - Intercompany,Payoneer HK
+2026-01-10,FX Conversion USD/HKD - Rate 7.812,FX-2026-0110,HKD,-78000.0,1000 - Cash & Equivalents,Payoneer HK
+2026-01-11,Zendesk Inc - Support Platform License,PO-SG-0202,USD,-5600.0,2100 - Accounts Payable,Payoneer SG
+2026-01-12,Xero Limited - Accounting SaaS Jan,PO-HK-0090,HKD,-8760.0,2100 - Accounts Payable,Payoneer HK
+2026-01-12,Staff Payroll - USD Denominated Employees,PAY-2026-01-12,USD,-62300.0,2100 - Accounts Payable,Payoneer HK
+2026-01-13,Deutsche Telekom AG - MPLS Circuit Jan,PO-EU-0302,EUR,-15400.0,2100 - Accounts Payable,Payoneer HK
+2026-01-13,Tencent Cloud International - Jan Revenue,INV-2026-0113,HKD,88500.0,1200 - Accounts Receivable,Payoneer HK
+2026-01-13,Klarna AB - BNPL Partnership Revenue,INV-2026-0113,EUR,55000.0,1200 - Accounts Receivable,Payoneer HK
+2026-01-14,China Mobile Enterprise - Corp Plan Jan,PO-CN-0402,CNY,-8840.0,2100 - Accounts Payable,Payoneer HK
+2026-01-15,Shopify APAC - Marketplace Revenue Share,INV-2026-0115,USD,78500.0,1200 - Accounts Receivable,Payoneer SG
+2026-01-15,WeWork (HK) Ltd - Flex Office Jan 2026,PO-HK-0088,HKD,-24500.0,2100 - Accounts Payable,Payoneer HK
+2026-01-16,HK Central Office Lease - Jan 2026,PO-HK-0092,HKD,-58000.0,2100 - Accounts Payable,Payoneer HK
+2026-01-16,HubSpot Inc - Marketing Automation,PO-SG-0203,USD,-12800.0,2100 - Accounts Payable,Payoneer SG
+2026-01-17,ADP Payroll Services - HKD Staff Jan,PO-HK-0091,HKD,-36400.0,2100 - Accounts Payable,Payoneer HK
+2026-01-18,Wirecard Legacy Settlement - CNY Pool,INV-2026-0121,CNY,425000.0,1000 - Cash & Equivalents,Payoneer HK
+2026-01-19,Meituan-Dianping Partnership Revenue,INV-2026-0119,HKD,33200.0,1200 - Accounts Receivable,Payoneer HK
+2026-01-19,WeChat Pay Distribution - Jan Revenue,WIR-2026-01-19,CNY,680000.0,1200 - Accounts Receivable,Payoneer HK
+2026-01-19,Cathay Pacific - Corporate Travel Jan,PO-HK-0094,HKD,-31600.0,2100 - Accounts Payable,Payoneer HK
+2026-01-20,Oracle Ireland - Database License Renewal,PO-EU-0303,EUR,-28600.0,2100 - Accounts Payable,Payoneer HK
+2026-01-20,KPMG Advisory Services - Q4 Audit,PO-HK-0093,HKD,-72500.0,2100 - Accounts Payable,Payoneer HK
+2026-01-21,Google Cloud APAC - Infrastructure Jan,PO-SG-0204,USD,-11200.0,2100 - Accounts Payable,Payoneer SG
+2026-01-22,JD.com HK - Partner Settlement Jan,INV-2026-0122,HKD,195000.0,1200 - Accounts Receivable,Payoneer HK
+2026-01-22,Standard Chartered HK - Loan Repayment,INV-2026-0125,HKD,67800.0,1000 - Cash & Equivalents,Payoneer HK
+2026-01-23,Lazada Marketplace - Commission Revenue,WIR-2026-01-23,USD,42750.0,1200 - Accounts Receivable,Payoneer SG
+2026-01-23,Intercompany EUR Pool Rebalancing,IC-EUR-0123,EUR,-64500.0,4500 - Intercompany,Payoneer HK
+2026-01-23,Huawei Cloud CN - Cloud Services Jan,PO-CN-0403,CNY,-56200.0,2100 - Accounts Payable,Payoneer HK
+2026-01-23,Payoneer DE - Monthly Payroll Transfer,WIR-2026-01-23,EUR,-41200.0,4500 - Intercompany,Payoneer HK
+2026-01-24,Visa Card - Merchant Settlement,WIR-2026-01-24,USD,15080.0,1200 - Accounts Receivable,Payoneer HK
+2026-01-26,Prudential Insurance Group Premium,PO-HK-0095,HKD,-18240.0,2100 - Accounts Payable,Payoneer HK
+2026-01-26,PayPal APAC Ltd - Merchant Revenue,INV-2026-0126,EUR,22200.0,1200 - Accounts Receivable,Payoneer HK
+2026-01-27,Workday Inc - HRIS Subscription Jan,PO-SG-0206,USD,-18500.0,2100 - Accounts Payable,Payoneer HK
+2026-01-27,Adyen NV - Payment Processing Settlement,INV-2026-0127,EUR,87300.0,1200 - Accounts Receivable,Payoneer HK
+2026-01-28,Stripe Payments Singapore Pte Ltd,STR-SG-0128,USD,-7950.0,2100 - Accounts Payable,Payoneer SG
+2026-01-28,Mastercard APAC - Processing Fees Jan,PO-SG-0207,USD,-9350.0,2100 - Accounts Payable,Payoneer SG
+2026-01-28,Intercompany Transfer to Payoneer AU,IC-HK-AU-0128,HKD,-120000.0,4500 - Intercompany,Payoneer HK
+2026-01-28,Beijing Office - Utilities & Maintenance,PO-CN-0404,CNY,-4350.0,2100 - Accounts Payable,Payoneer HK
+2026-01-29,Deloitte Advisory (HK) - Consulting Q4,PO-HK-0096,HKD,-95000.0,2100 - Accounts Payable,Payoneer HK
+2026-01-29,Okta Inc - Identity Management License,PO-SG-0208,USD,-14200.0,2100 - Accounts Payable,Payoneer SG
+2026-01-29,UnionPay International - Settlement,WIR-2026-01-29,CNY,920000.0,1200 - Accounts Receivable,Payoneer HK
+2026-01-30,Microsoft Azure APAC - Cloud Renewal,PO-HK-0097,HKD,-38400.0,2100 - Accounts Payable,Payoneer HK
+2026-01-30,Société Générale - EUR Fx Hedge Settle,PO-EU-0304,EUR,-52000.0,1000 - Cash & Equivalents,Payoneer HK
+2026-01-30,Tencent Cloud CN - Infrastructure Jan,PO-CN-0405,CNY,-88500.0,2100 - Accounts Payable,Payoneer HK
+2026-01-30,Hang Seng Bank - Deposit Interest,INT-2026-0130,HKD,1240.0,1000 - Cash & Equivalents,Payoneer HK
+2026-01-31,China UnionPay - Processing Fee Jan,PO-CN-0406,CNY,-12300.0,2100 - Accounts Payable,Payoneer HK
+2026-01-31,HKEX Listing Compliance Fees Q1,PO-HK-0098,HKD,-15000.0,2100 - Accounts Payable,Payoneer HK
+2026-01-31,Payoneer JP - Monthly Intragroup Funding,IC-HK-JP-0131,HKD,-280000.0,4500 - Intercompany,Payoneer JP
+2026-01-31,AWS US-East - Developer Environment,PO-SG-0209,USD,-3850.0,2100 - Accounts Payable,Payoneer SG
+2026-01-31,Slack Technologies - Team Comms Renewal,PO-SG-0210,USD,-6120.0,2100 - Accounts Payable,Payoneer HK
+2026-01-31,Payoneer AU - End-of-Month Repatriation,IC-HK-AU-0131,EUR,95000.0,4500 - Intercompany,Payoneer AU
